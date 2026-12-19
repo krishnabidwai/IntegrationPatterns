@@ -5,6 +5,9 @@
         <members>OrderSyncBatch</members>
         <members>OrderSyncBatchTest</members>
         <members>OrderSyncScheduler</members>
+        <members>OrderEventPublisher</members>
+        <members>OrderPlatformEventTest</members>
+        <members>OrderSyncQueueable</members>
         <name>ApexClass</name>
     </types>
     <types>
@@ -18,6 +21,11 @@
     <types>
         <members>Order_Sync_Event__e</members>
         <name>CustomObject</name>
+    </types>
+    <types>
+        <members>OrderSyncEventTrigger</members>
+        <members>OrderTrigger</members>
+        <name>ApexTrigger</name>
     </types>
     <version>62.0</version>
 </Package>
