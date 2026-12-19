@@ -15,5 +15,9 @@
         <members>ERP_Org</members>
         <name>NamedCredential</name>
     </types>
+    <types>
+        <members>Order_Sync_Event__e</members>
+        <name>CustomObject</name>
+    </types>
     <version>62.0</version>
 </Package>
