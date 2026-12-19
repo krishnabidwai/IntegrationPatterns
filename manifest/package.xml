@@ -1,22 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <Package xmlns="http://soap.sforce.com/2006/04/metadata">
     <types>
-        <members>ErpOrderClient</members>
-        <members>OrderSyncBatch</members>
-        <members>OrderSyncBatchTest</members>
-        <members>OrderSyncScheduler</members>
         <members>OrderEventPublisher</members>
         <members>OrderPlatformEventTest</members>
         <members>OrderSyncQueueable</members>
         <name>ApexClass</name>
-    </types>
-    <types>
-        <members>ERP_Org_Credential</members>
-        <name>ExternalCredential</name>
-    </types>
-    <types>
-        <members>ERP_Org</members>
-        <name>NamedCredential</name>
     </types>
     <types>
         <members>Order_Sync_Event__e</members>
